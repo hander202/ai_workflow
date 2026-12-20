@@ -2,7 +2,7 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 TARGET="${HOME}/workflow_autoupdate"
-REPO_URL="${1:-https://github.com/Xander-Lein/ai_workflow.git}"
+REPO_URL="${1:-https://github.com/hander202/ai_workflow.git}"
 BRANCH="${2:-main}"
 
 mkdir -p "$TARGET"

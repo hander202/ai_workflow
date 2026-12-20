@@ -4,7 +4,7 @@
   create config, run first sync, register daily Task Scheduler job.
 #>
 param(
-    [string]$RepoUrl = "https://github.com/Xander-Lein/ai_workflow.git",
+    [string]$RepoUrl = "https://github.com/hander202/ai_workflow.git",
     [string]$Branch = "main"
 )
 
